@@ -1,0 +1,12 @@
+# Firmware build output
+src/bin/
+src/*.elf
+src/*.bin
+src/*.hex
+src/*.map
+src/generated.*.ld
+
+# Host-side ringbuffer test
+*.o
+*.d
+src/t/test_ringbuf
